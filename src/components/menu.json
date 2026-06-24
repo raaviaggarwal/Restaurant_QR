@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "CLASSIC FRENCH FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 2,
+    "name": "LOADED FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 3,
+    "name": "SWEET POTATO FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 4,
+    "name": "CURLY FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 5,
+    "name": "CHEESE FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 6,
+    "name": "CHILI CHEESE FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 7,
+    "name": "TRUFFLE PARMESAN FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 8,
+    "name": "GARLIC HERB FRIES",
+    "price": "Rs 149",
+    "category": "Fries"
+  },
+  {
+    "id": 9,
+    "name": "SOFT DRINKS",
+    "price": "Rs 149",
+    "category": "Beverages"
+  },
+  {
+    "id": 10,
+    "name": "ICED TEA",
+    "price": "Rs 149",
+    "category": "Beverages"
+  },
+  {
+    "id": 11,
+    "name": "MILKSHAKES",
+    "price": "Rs 149",
+    "category": "Beverages"
+  },
+  {
+    "id": 12,
+    "name": "FRESHLY SQUEEZED LEMONADE",
+    "price": "Rs 149",
+    "category": "Beverages"
+  }
+]
